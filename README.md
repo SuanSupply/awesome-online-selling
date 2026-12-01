@@ -39,6 +39,7 @@ A curated list of free, genuinely useful resources for people who sell online: E
 ## Free calculators and tools
 - [SuanSupply free calculators](https://suansupply.com/tools/) - landed cost, Etsy, reseller, ROAS, markup and margin calculators; no signup.
 - [Embeddable seller calculators](https://github.com/SuanSupply/free-seller-calculators) - copy-paste snippets for blogs.
+- [Resale IQ free reseller tools](https://resaleiq.dev/tools?utm_source=github-awesome-online-selling&utm_medium=directory) - fee and shipping calculators for Vinted, eBay, Depop and more, offer planner and a price check; free, no card.
 
 ## Data
 - [Marketplace fees dataset](https://github.com/SuanSupply/marketplace-fees) - dated, sourced seller fees in JSON and CSV.
