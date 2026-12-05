@@ -39,6 +39,7 @@ A curated list of free, genuinely useful resources for people who sell online: E
 ## Free calculators and tools
 - [SuanSupply free calculators](https://suansupply.com/tools/) - landed cost, Etsy, reseller, ROAS, markup and margin calculators; no signup.
 - [Embeddable seller calculators](https://github.com/SuanSupply/free-seller-calculators) - copy-paste snippets for blogs.
+- [MarginFees](https://marginfees.com/ebay-us/fee-calculator/) - free eBay fee calculator for US, UK and DE with 2026 final value fee tables; no signup.
 
 ## Data
 - [Marketplace fees dataset](https://github.com/SuanSupply/marketplace-fees) - dated, sourced seller fees in JSON and CSV.
