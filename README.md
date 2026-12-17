@@ -39,6 +39,7 @@ A curated list of free, genuinely useful resources for people who sell online: E
 ## Free calculators and tools
 - [SuanSupply free calculators](https://suansupply.com/tools/) - landed cost, Etsy, reseller, ROAS, markup and margin calculators; no signup.
 - [Embeddable seller calculators](https://github.com/SuanSupply/free-seller-calculators) - copy-paste snippets for blogs.
+- [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) - Free calculator comparing published EU packaging EPR registration, authorised representative and eco-fee costs by country (Germany, France, Austria, Spain, Italy) for Amazon, eBay and Etsy sellers, with a register-vs-block view. No sign-up.
 
 ## Data
 - [Marketplace fees dataset](https://github.com/SuanSupply/marketplace-fees) - dated, sourced seller fees in JSON and CSV.
