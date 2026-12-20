@@ -39,6 +39,7 @@ A curated list of free, genuinely useful resources for people who sell online: E
 ## Free calculators and tools
 - [SuanSupply free calculators](https://suansupply.com/tools/) - landed cost, Etsy, reseller, ROAS, markup and margin calculators; no signup.
 - [Embeddable seller calculators](https://github.com/SuanSupply/free-seller-calculators) - copy-paste snippets for blogs.
+- [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) - Free TikTok Shop fee calculator for US sellers: 6%/5% referral fee, creator commission, payout, profit and break-even per sale. No sign-up.
 
 ## Data
 - [Marketplace fees dataset](https://github.com/SuanSupply/marketplace-fees) - dated, sourced seller fees in JSON and CSV.
