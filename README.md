@@ -37,6 +37,8 @@ A curated list of free, genuinely useful resources for people who sell online: E
 - [Incoterms 2020 (ICC)](https://iccwbo.org/business-solutions/incoterms-rules/) - the official trade terms.
 
 ## Free calculators and tools
+
+- [FeeCalc](https://feecalculator.github.io/fee-calculator/) - Free eBay, Etsy and Amazon FBA fee and profit calculator with line-by-line fee breakdowns, no account needed.
 - [SuanSupply free calculators](https://suansupply.com/tools/) - landed cost, Etsy, reseller, ROAS, markup and margin calculators; no signup.
 - [Embeddable seller calculators](https://github.com/SuanSupply/free-seller-calculators) - copy-paste snippets for blogs.
 
