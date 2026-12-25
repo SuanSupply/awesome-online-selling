@@ -39,6 +39,7 @@ A curated list of free, genuinely useful resources for people who sell online: E
 ## Free calculators and tools
 - [SuanSupply free calculators](https://suansupply.com/tools/) - landed cost, Etsy, reseller, ROAS, markup and margin calculators; no signup.
 - [Embeddable seller calculators](https://github.com/SuanSupply/free-seller-calculators) - copy-paste snippets for blogs.
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) - Free, no sign-up: every Etsy fee line by line ($0.20 listing, 6.5% transaction on price + shipping charged, 3% + $0.25 US payment processing, 15%/12% Offsite Ads), plus profit, margin and break-even price. Worked example: a $100 item leaves $90.05 after $9.95 in standard fees.
 
 ## Data
 - [Marketplace fees dataset](https://github.com/SuanSupply/marketplace-fees) - dated, sourced seller fees in JSON and CSV.
